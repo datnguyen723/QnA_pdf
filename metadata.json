@@ -1,0 +1,5 @@
+{
+  "name": "Hỏi đáp PDF",
+  "description": "Công cụ phân tích PDF thông minh hỗ trợ cả văn bản và bản scan sử dụng Gemini 2.5 Flash và công nghệ OCR.",
+  "requestFramePermissions": []
+}
